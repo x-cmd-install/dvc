@@ -1,3 +1,15 @@
+- repo: nix_unstable
+  srcname: dvc
+  visiblename: dvc
+  version: 3.67.1
+  origversion: null
+  status: newest
+  summary: Version Control System for Machine Learning Projects
+  maintainers:
+    - roger.qiu@matrix.ai
+    - mail@fabian-affolter.ch
+  licenses:
+    - Apache-2.0
 - repo: aosc
   srcname: app-vcs/dvc
   binname: dvc
@@ -156,8 +168,20 @@
     - mail@fabian-affolter.ch
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: dvc
+  visiblename: dvc
+  version: 3.67.1
+  origversion: null
+  status: newest
+  summary: Version Control System for Machine Learning Projects
+  maintainers:
+    - roger.qiu@matrix.ai
+    - mail@fabian-affolter.ch
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: dvc-with-remotes
   visiblename: dvc
   version: 3.67.1
   origversion: null
