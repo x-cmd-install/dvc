@@ -47,31 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,064 · **Forks**: 1,364 · **Open issues**: 4,915 · **Contributors**: 298
+- **Stars**: 16,069 · **Forks**: 1,366 · **Open issues**: 4,915 · **Contributors**: 298
 
 ## Totals (cumulative)
 
-- **Releases**: 565 · **Merged PRs**: 5057 · **Open PRs**: 59 · **Closed issues**: 4718 · **Open issues**: 197 · **Commits**: 9579
+- **Releases**: 565 · **Merged PRs**: 5057 · **Open PRs**: 61 · **Closed issues**: 4718 · **Open issues**: 197 · **Commits**: 9579
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 16 | 0 | 0 | 0 | 0 | 0 |
-
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/dvc). **10** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.67.1` | ✅ latest |
-| Nix unstable | `3.67.1` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 16 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for dvc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:40:03Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:21Z._
