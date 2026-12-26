@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.67.1` (2026-03-31)
-- **Last commit**: 2026-12-19
+- **Latest**: `3.68.0` (2026-12-25)
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 565 · **Merged PRs**: 5057 · **Open PRs**: 63 · **Closed issues**: 4718 · **Open issues**: 198 · **Commits**: 9579
+- **Releases**: 566 · **Merged PRs**: 5057 · **Open PRs**: 63 · **Closed issues**: 4718 · **Open issues**: 198 · **Commits**: 9580
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 17 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for dvc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:09Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:54:10Z._
