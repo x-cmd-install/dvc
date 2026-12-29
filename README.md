@@ -24,16 +24,6 @@ Total: **71,663** lines of code across **559** files in the top 5 languages.
 | Yaml | 13 | 0 | 0 | 1 |
 | Sh | 1 | 1 | 0 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.4 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/iterative/dvc>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,066 · **Forks**: 1,372 · **Open issues**: 4,918 · **Contributors**: 298
+- **Stars**: 16,069 · **Forks**: 1,371 · **Open issues**: 4,918 · **Contributors**: 298
 
 ## Totals (cumulative)
 
@@ -57,12 +47,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 17 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/dvc). **5** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.68.0` | ✅ latest |
+| Nix unstable | `3.67.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +72,4 @@ Install metadata for dvc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:11:53Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:05:24Z._
