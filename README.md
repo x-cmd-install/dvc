@@ -24,6 +24,16 @@ Total: **71,663** lines of code across **559** files in the top 5 languages.
 | Yaml | 13 | 0 | 0 | 1 |
 | Sh | 1 | 1 | 0 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.6 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/iterative/dvc>
@@ -37,7 +47,7 @@ Total: **71,663** lines of code across **559** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,071 · **Forks**: 1,375 · **Open issues**: 4,919 · **Contributors**: 298
+- **Stars**: 16,074 · **Forks**: 1,374 · **Open issues**: 4,919 · **Contributors**: 298
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **71,663** lines of code across **559** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 17 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for dvc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:17Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:11:34Z._
